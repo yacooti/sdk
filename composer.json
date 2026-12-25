@@ -1,0 +1,26 @@
+{
+    "name": "yacooti/sdk",
+    "description": "Yacooti's API for PHP: customers, invoices signed by KRA, payments and webhooks",
+    "keywords": ["yacooti", "etims", "kra", "kenya", "invoices"],
+    "homepage": "https://yacooti.com/developers",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Yacooti\\": "src/"
+        }
+    },
+    "scripts": {
+        "generate": "@php scripts/generate.php",
+        "test": "@php tests/run.php",
+        "types": "phpstan analyse"
+    }
+}
